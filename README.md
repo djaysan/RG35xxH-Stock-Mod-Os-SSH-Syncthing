@@ -128,6 +128,8 @@ All credits where due! Special thanks:
 
 ## Support
 
+More 3DS, DS and handheld projects and guides on [RetroModLab](https://www.retromodlab.com).
+
 If this saved you time, you can support my work:
 
 [<img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Buy Me a Coffee at ko-fi.com" height="36">](https://ko-fi.com/H2H81I6YY1)
